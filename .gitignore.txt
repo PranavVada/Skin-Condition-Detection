@@ -1,0 +1,17 @@
+# ignore large and generated files
+data/raw/
+data/processed/
+models/*
+outputs/
+
+# but allow small sample images
+!data/sample_*.jpg
+
+# Python cache / Jupyter checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
