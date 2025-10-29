@@ -133,8 +133,8 @@ Accuracy and loss plots for each model are included in the notebook (`Project.ip
 ## ✍️ Author
 
 **Your Name**  
-[GitHub Profile](https://github.com/<your-username>)  
-📧 your.email@example.com  
+[GitHub Profile](https://github.com/PranavVada)  
+📧 vaadapranav@gmail.com
 
 ---
 
